@@ -31,6 +31,6 @@ class TodoAdapter(private var lista: List<TodoResponse>) :
 
     fun actualizarLista(nuevaLista: List<TodoResponse>) {
         lista = nuevaLista
-        notifyDataSetChanged()
+        //notifyDataSetChanged()
     }
 }

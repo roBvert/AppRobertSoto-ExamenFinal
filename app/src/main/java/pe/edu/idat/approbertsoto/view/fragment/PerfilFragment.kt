@@ -26,7 +26,6 @@ class PerfilFragment : Fragment() {
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         super.onViewCreated(view, savedInstanceState)
 
-        // Recuperar el codpaciente que pasamos desde MainActivity
         val codpaciente = activity?.intent?.getStringExtra("codpaciente") ?: ""
 
         lifecycleScope.launch {

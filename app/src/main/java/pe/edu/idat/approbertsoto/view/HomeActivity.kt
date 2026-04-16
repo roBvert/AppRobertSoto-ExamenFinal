@@ -16,7 +16,6 @@ class HomeActivity : AppCompatActivity() {
         binding = ActivityHomeBinding.inflate(layoutInflater)
         setContentView(binding.root)
 
-        // Fragment por defecto al entrar
         supportFragmentManager.beginTransaction()
             .replace(R.id.fragmentContainer, TodoFragment())
             .commit()
